@@ -1,0 +1,2 @@
+Common commands to interact with node
+1. Initialize a new project 'npm init' this will also create a package.json file   which will have dependencies and project metadata.
